@@ -26,7 +26,7 @@ def replace_character_in_string():
     result_output.insert(tk.END, new_text)  # Display the new text
 
 # Create the main window
-root = tk.Tk()
+root = tk.Tk(className="text-formatter")
 root.title("Text Formatter")
 
 # Create and place the widgets
