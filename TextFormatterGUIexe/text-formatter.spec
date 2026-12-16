@@ -2,7 +2,7 @@
 
 
 a = Analysis(
-    ['textformattergui.py'],
+    ['../textformattergui.py'],
     pathex=[],
     binaries=[],
     datas=[],
@@ -22,7 +22,7 @@ exe = EXE(
     a.binaries,
     a.datas,
     [],
-    name='textformattergui',
+    name='text-formatter',
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -35,5 +35,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['/home/gilmar/Programación/Text-Formatter'],
+    icon=['img/text-icon.png'],
 )
