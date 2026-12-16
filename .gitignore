@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# PyInstaller build artifacts
+TextFormatterGUIexe/build/
+TextFormatterGUIexe/dist/
